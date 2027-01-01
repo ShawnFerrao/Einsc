@@ -43,9 +43,9 @@
     .hero-skyline {
       width:100%; display:block; pointer-events:none;
       height:clamp(80px,12vw,140px);
-      object-fit:cover; object-position:center bottom;
-      mix-blend-mode:luminosity;
-      opacity:.18;
+      object-fit:contain; object-position:center bottom;
+      filter: brightness(0) saturate(100%) invert(80%) sepia(40%) saturate(600%) hue-rotate(5deg) brightness(85%);
+      opacity:.6;
     }
 
     .page-hero__inner {
@@ -399,6 +399,9 @@
       setting; EINSC 2027 brings the substance.
     </p>
 
+
+    <img src="https://einsc.com/wp-content/uploads/2027/01/vecteezy_dubai-skyline-silhouette_71267586-Photoroom.png"
+         alt="Dubai skyline silhouette" class="hero-skyline">
 
     <div class="venue-meta">
       <div class="venue-meta__item">
