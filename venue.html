@@ -39,20 +39,19 @@
         radial-gradient(ellipse 80% 60% at 100% 30%, rgba(201,169,110,.09) 0%, transparent 60%),
         radial-gradient(ellipse 50% 70% at 0% 80%, rgba(13,27,62,.7) 0%, transparent 55%);
     }
-    /* Pyramid-inspired decorative lines */
-    .hero-skyline {
-      position:absolute; bottom:0; left:0; right:0;
-      width:100%; height:auto;
-      display:block; pointer-events:none;
-      /* match the gold text colour #c9a96e */
-      filter: brightness(0) saturate(100%) invert(74%) sepia(28%) saturate(700%) hue-rotate(5deg) brightness(95%);
-      opacity:.3;
-      object-fit:contain; object-position:center bottom;
+    .page-hero__top {
+      display:grid; grid-template-columns:minmax(0,1fr) 36%; column-gap:24px; align-items:end;
+    }
+    .hero-skyline { pointer-events:none; }
+    /* -8.5% cancels the PNG's transparent bottom margin so the skyline stands on the line below */
+    .hero-skyline img {
+      display:block; width:100%; height:auto; margin-bottom:-8.5%;
+      filter:url(#skyline-gold);
     }
 
     .page-hero__inner {
       position:relative; z-index:2; max-width:var(--max); margin:0 auto; width:100%;
-      padding-bottom:clamp(120px,18vw,200px);
+      padding-bottom:56px;
     }
     .page-hero__eyebrow {
       font-size:11px; font-weight:600; letter-spacing:.28em; text-transform:uppercase;
@@ -75,8 +74,6 @@
     .venue-meta {
       display:flex; gap:0; flex-wrap:wrap;
       border-top:1px solid rgba(201,169,110,.18);
-      position:relative; z-index:3;
-      background:rgba(2,5,16,.85); backdrop-filter:blur(4px);
     }
     .venue-meta__item {
       flex:1; min-width:180px; padding:24px 28px;
@@ -365,7 +362,13 @@
       .dining-grid { grid-template-columns:1fr 1fr; }
       .venue-features { grid-template-columns:repeat(2,1fr); }
     }
+    @media(min-width:901px) {
+      .page-hero__title { white-space:nowrap; }
+    }
     @media(max-width:900px) {
+      .page-hero__top { grid-template-columns:1fr; }
+      .page-hero__desc { margin-bottom:32px; }
+      .hero-skyline { width:100%; max-width:420px; }
       .intro-inner   { grid-template-columns:1fr; }
       .location-inner{ grid-template-columns:1fr; }
       .stay-inner    { grid-template-columns:1fr; }
@@ -377,7 +380,10 @@
     @media(max-width:640px) {
       .highlights-grid { grid-template-columns:1fr; }
       .intro-stats     { grid-template-columns:1fr 1fr; }
-      .venue-meta__item{ min-width:140px; }
+      .venue-meta { display:grid; grid-template-columns:1fr 1fr; }
+      .venue-meta__item { min-width:0; padding:20px 0 20px 20px; }
+      .venue-meta__item:nth-child(odd) { padding:20px 12px 20px 0; }
+      .venue-meta__item:nth-child(even) { border-right:none; }
       .stay-ctas       { flex-direction:column; }
       .venue-features { grid-template-columns:repeat(2,1fr); }
     }
@@ -392,10 +398,10 @@
 <!-- -- PAGE HERO ------------------------------------------------ -->
 <section class="page-hero">
   <div class="page-hero__bg"></div>
-  <img src="https://einsc.com/wp-content/uploads/2027/01/vecteezy_dubai-skyline-silhouette_71267586-Photoroom.png"
-       alt="Dubai skyline silhouette" class="hero-skyline">
 
   <div class="page-hero__inner">
+    <div class="page-hero__top">
+    <div>
     <span class="page-hero__eyebrow">EINSC 2027 &mdash; 30 &amp; 31 January 2027, Dubai</span>
     <h1 class="page-hero__title">Where the 10th EINSC<br>Comes to Life</h1>
     <p class="page-hero__subtitle">The Creekside Hotel Dubai, an Accor Hotel</p>
@@ -404,7 +410,12 @@
       hosted at one of Dubai's most iconic five-star addresses. The Creekside Hotel Dubai, an Accor Hotel provides the
       setting; EINSC 2027 brings the substance.
     </p>
-
+    </div>
+    <div class="hero-skyline">
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="skyline-gold" color-interpolation-filters="sRGB"><feFlood flood-color="#c9a96e"/><feComposite in2="SourceAlpha" operator="in"/></filter></svg>
+      <img src="https://einsc.com/wp-content/uploads/2027/01/vecteezy_dubai-skyline-silhouette_71267586-Photoroom.png" alt="">
+    </div>
+    </div>
 
     <div class="venue-meta">
       <div class="venue-meta__item">
