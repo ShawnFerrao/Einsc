@@ -29,8 +29,8 @@
 
     /* -- PAGE HERO ------------------------------------------- */
     .page-hero {
-      background:var(--dark); padding:140px var(--pad) 0;
-      position:relative; overflow:hidden; min-height:80vh;
+      background:var(--dark); padding:160px var(--pad) 60px;
+      position:relative; overflow:hidden; min-height:70vh;
       display:flex; flex-direction:column; justify-content:flex-end;
     }
     .page-hero__bg {
@@ -42,13 +42,13 @@
     /* Pyramid-inspired decorative lines */
     .hero-pyramid {
       position:absolute; right:var(--pad); top:50%; transform:translateY(-50%);
-      opacity:.06; pointer-events:none;
+      opacity:.03; pointer-events:none;
     }
     .hero-pyramid svg { width:clamp(200px,28vw,420px); height:auto; }
 
     .page-hero__inner {
       position:relative; z-index:2; max-width:var(--max); margin:0 auto; width:100%;
-      padding-bottom:64px;
+      padding-bottom:0;
     }
     .page-hero__eyebrow {
       font-size:11px; font-weight:600; letter-spacing:.28em; text-transform:uppercase;
