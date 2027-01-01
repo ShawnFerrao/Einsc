@@ -41,12 +41,11 @@
     }
     /* Pyramid-inspired decorative lines */
     .hero-skyline {
-      width:100%; max-width:var(--max); margin:0 auto;
-      display:block; pointer-events:none;
-      /* tint white silhouette to gold */
-      filter: brightness(0) saturate(100%) invert(80%) sepia(40%) saturate(600%) hue-rotate(5deg) brightness(90%);
-      opacity:.55;
-      height:clamp(60px,10vw,120px); object-fit:cover; object-position:center bottom;
+      width:100%; display:block; pointer-events:none;
+      height:clamp(80px,12vw,140px);
+      object-fit:cover; object-position:center bottom;
+      mix-blend-mode:luminosity;
+      opacity:.18;
     }
 
     .page-hero__inner {
@@ -400,8 +399,12 @@
       setting; EINSC 2027 brings the substance.
     </p>
 
-    <img src="https://einsc.com/wp-content/uploads/2027/01/vecteezy_dubai-skyline-silhouette_71267586.jpg"
-         alt="Dubai skyline silhouette" class="hero-skyline">
+    <div style="position:relative; width:100%; margin-bottom:0; overflow:hidden; height:clamp(80px,12vw,140px);">
+      <img src="https://einsc.com/wp-content/uploads/2027/01/vecteezy_dubai-skyline-silhouette_71267586.jpg"
+           alt="Dubai skyline silhouette" class="hero-skyline"
+           style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center bottom;">
+      <div style="position:absolute; inset:0; background:rgba(201,169,110,.35); mix-blend-mode:multiply;"></div>
+    </div>
 
     <div class="venue-meta">
       <div class="venue-meta__item">
