@@ -29,8 +29,8 @@
 
     /* -- PAGE HERO ------------------------------------------- */
     .page-hero {
-      background:var(--dark); padding:160px var(--pad) 60px;
-      position:relative; overflow:hidden; min-height:70vh;
+      background:var(--dark); padding:160px var(--pad) 0;
+      position:relative; overflow:hidden; min-height:75vh;
       display:flex; flex-direction:column; justify-content:flex-end;
     }
     .page-hero__bg {
@@ -41,17 +41,18 @@
     }
     /* Pyramid-inspired decorative lines */
     .hero-skyline {
-      position:absolute; right:0; top:50%; transform:translateY(-50%);
-      width:clamp(280px,42vw,560px); height:auto;
+      position:absolute; bottom:0; left:0; right:0;
+      width:100%; height:auto;
       display:block; pointer-events:none;
       /* match the gold text colour #c9a96e */
       filter: brightness(0) saturate(100%) invert(74%) sepia(28%) saturate(700%) hue-rotate(5deg) brightness(95%);
-      opacity:.55;
+      opacity:.3;
+      object-fit:contain; object-position:center bottom;
     }
 
     .page-hero__inner {
       position:relative; z-index:2; max-width:var(--max); margin:0 auto; width:100%;
-      padding-bottom:0;
+      padding-bottom:clamp(120px,18vw,200px);
     }
     .page-hero__eyebrow {
       font-size:11px; font-weight:600; letter-spacing:.28em; text-transform:uppercase;
@@ -74,6 +75,8 @@
     .venue-meta {
       display:flex; gap:0; flex-wrap:wrap;
       border-top:1px solid rgba(201,169,110,.18);
+      position:relative; z-index:3;
+      background:rgba(2,5,16,.85); backdrop-filter:blur(4px);
     }
     .venue-meta__item {
       flex:1; min-width:180px; padding:24px 28px;
