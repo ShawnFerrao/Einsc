@@ -287,9 +287,9 @@
     html body .btn-outline,
     html body .btn-outline:visited { color:rgba(240,236,228,.75) !important; background:transparent !important; border:1.5px solid rgba(255,255,255,.2) !important; text-decoration:none !important; }
     html body .btn-outline:hover   { color:#c9a96e !important; border-color:#c9a96e !important; }
-    html body .raffles-cta,
-    html body .raffles-cta:visited { color:#020510 !important; background:#c9a96e !important; text-decoration:none !important; }
-    html body .raffles-cta:hover   { background:#e2c28a !important; }
+    html body .venue-cta,
+    html body .venue-cta:visited { color:#020510 !important; background:#c9a96e !important; text-decoration:none !important; }
+    html body .venue-cta:hover   { background:#e2c28a !important; }
 
     /* ab-value and sd-value links */
     html body .ab-value a,
@@ -304,36 +304,36 @@
     .elementor-editor-active .location-section { background:var(--dark) !important; }
     .elementor-editor-active .stay-section  { background:var(--navy)  !important; }
     .elementor-editor-active .highlights-section { background:var(--cream) !important; }
-    .elementor-editor-active .raffles-section    { background:var(--navy)  !important; }
-    .elementor-editor-active .raffles-text-col   { background:var(--navy)  !important; }
+    .elementor-editor-active .venue-section    { background:var(--navy)  !important; }
+    .elementor-editor-active .venue-text-col   { background:var(--navy)  !important; }
 
     /* -- RAFFLES HOTEL -------------------------------------------- */
-    .raffles-section { background:var(--navy); overflow:hidden; }
-    .raffles-inner {
+    .venue-section { background:var(--navy); overflow:hidden; }
+    .venue-inner {
       max-width:100%; display:grid; grid-template-columns:1fr 1fr;
     }
-    .raffles-img-col {
+    .venue-img-col {
       min-height:520px;
       background:url('https://einsc.com/wp-content/uploads/2026/12/Creek-Side-Hotel.jpg') center/cover no-repeat;
     }
-    .raffles-text-col {
+    .venue-text-col {
       padding:clamp(52px,7vw,88px) clamp(36px,5vw,80px);
       display:flex; flex-direction:column; justify-content:center;
       background:var(--navy);
     }
-    .raffles-text-col .eyebrow {
+    .venue-text-col .eyebrow {
       font-size:11px; font-weight:600; letter-spacing:.26em; text-transform:uppercase;
       color:var(--gold); margin-bottom:14px; display:block;
     }
-    .raffles-text-col h2 {
+    .venue-text-col h2 {
       font-family:var(--serif); font-size:clamp(2rem,3.5vw,3rem); font-weight:300;
       color:var(--cream); line-height:1.15; margin-bottom:20px;
     }
-    .raffles-rule { width:48px; height:2px; background:var(--gold); margin-bottom:28px; }
-    .raffles-text-col p {
+    .venue-rule { width:48px; height:2px; background:var(--gold); margin-bottom:28px; }
+    .venue-text-col p {
       font-size:18px; font-weight:300; color:rgba(240,236,228,.62); line-height:1.9; margin-bottom:18px;
     }
-    .raffles-features {
+    .venue-features {
       display:grid; grid-template-columns:repeat(4,1fr); gap:16px;
       margin:28px 0 36px;
     }
@@ -346,17 +346,17 @@
       font-size:10px; font-weight:600; letter-spacing:.12em; text-transform:uppercase;
       color:rgba(240,236,228,.38);
     }
-    .raffles-cta {
+    .venue-cta {
       display:inline-block; font-size:11px; font-weight:600; letter-spacing:.18em;
       text-transform:uppercase; color:var(--dark); background:var(--gold);
       padding:14px 28px; text-decoration:none; transition:background .22s; align-self:flex-start;
     }
-    .raffles-cta:hover { background:var(--gold-l); }
+    .venue-cta:hover { background:var(--gold-l); }
 
     /* -- RESPONSIVE -------------------------------------------- */
     @media(max-width:1100px) {
       .dining-grid { grid-template-columns:1fr 1fr; }
-      .raffles-features { grid-template-columns:repeat(2,1fr); }
+      .venue-features { grid-template-columns:repeat(2,1fr); }
     }
     @media(max-width:900px) {
       .intro-inner   { grid-template-columns:1fr; }
@@ -364,15 +364,15 @@
       .stay-inner    { grid-template-columns:1fr; }
       .highlights-grid { grid-template-columns:1fr 1fr; }
       .dining-grid   { grid-template-columns:1fr 1fr; }
-      .raffles-inner { grid-template-columns:1fr; }
-      .raffles-img-col { min-height:320px; }
+      .venue-inner { grid-template-columns:1fr; }
+      .venue-img-col { min-height:320px; }
     }
     @media(max-width:640px) {
       .highlights-grid { grid-template-columns:1fr; }
       .intro-stats     { grid-template-columns:1fr 1fr; }
       .venue-meta__item{ min-width:140px; }
       .stay-ctas       { flex-direction:column; }
-      .raffles-features { grid-template-columns:repeat(2,1fr); }
+      .venue-features { grid-template-columns:repeat(2,1fr); }
     }
     @media(max-width:480px) {
     }
@@ -469,16 +469,16 @@
 </section>
 
 <!-- -- RAFFLES HOTEL ---------------------------------------------- -->
-<section class="raffles-section">
-  <div class="raffles-inner">
-    <div class="raffles-img-col" role="img" aria-label="The Creekside Hotel Dubai, an Accor Hotel - EINSC 2027 Conference Venue"></div>
-    <div class="raffles-text-col">
+<section class="venue-section">
+  <div class="venue-inner">
+    <div class="venue-img-col" role="img" aria-label="The Creekside Hotel Dubai, an Accor Hotel - EINSC 2027 Conference Venue"></div>
+    <div class="venue-text-col">
       <span class="eyebrow">The Conference Venue</span>
       <h2>The Creekside Hotel Dubai, an Accor Hotel</h2>
-      <div class="raffles-rule"></div>
+      <div class="venue-rule"></div>
       <p>Situated along the historic Dubai Creek, The Creekside Hotel Dubai is an Accor Hotel offering world-class conference facilities in one of the city's most storied settings. As the host venue for EINSC 2027, it brings together outstanding event infrastructure and the warm, distinctive hospitality that defines the Accor experience.</p>
       <p>From its grand ballroom and purpose-built meeting rooms to its rooftop terrace and six award-winning restaurants, every detail has been considered - so delegates can focus entirely on the science, the sessions, and the connections that matter.</p>
-      <div class="raffles-features">
+      <div class="venue-features">
         <div class="rf-item">
           <div class="rf-num">248</div>
           <div class="rf-label">Rooms &amp; Suites</div>
@@ -496,7 +496,7 @@
           <div class="rf-label">Est. in Dubai</div>
         </div>
       </div>
-      <a href="https://all.accor.com/hotel/B4E2/index.en.shtml" target="_blank" rel="noopener" class="raffles-cta">Explore The Creekside Hotel Dubai</a>
+      <a href="https://all.accor.com/hotel/B4E2/index.en.shtml" target="_blank" rel="noopener" class="venue-cta">Explore The Creekside Hotel Dubai</a>
     </div>
   </div>
 </section>
@@ -612,7 +612,7 @@
         </div>
         <div>
           <div class="ab-label">Venue Email</div>
-          <div class="ab-value"><a href="mailto:dubai@raffles.com">dubai@raffles.com</a></div>
+          <div class="ab-value"><a href="mailto:reservations@creeksidehoteldubai.com">reservations@creeksidehoteldubai.com</a></div>
         </div>
       </div>
 
@@ -676,7 +676,7 @@
         <a href="https://all.accor.com/hotel/B4E2/index.en.shtml" target="_blank" rel="noopener" class="btn-gold">
           <span>Book at The Creekside Hotel Dubai, an Accor Hotel</span>
         </a>
-        <a href="mailto:dubai@raffles.com?subject=EINSC 2027 Group Booking" class="btn-outline">
+        <a href="mailto:reservations@creeksidehoteldubai.com?subject=EINSC 2027 Group Booking" class="btn-outline">
           <span>Group Booking Enquiry</span>
         </a>
       </div>
@@ -721,7 +721,7 @@
         </div>
         <div>
           <div class="sd-label">Group Rates</div>
-          <div class="sd-value">Preferential EINSC 2027 rates available &mdash; <a href="mailto:dubai@raffles.com?subject=EINSC 2027 Group Booking">enquire directly</a></div>
+          <div class="sd-value">Preferential EINSC 2027 rates available &mdash; <a href="mailto:reservations@creeksidehoteldubai.com?subject=EINSC 2027 Group Booking">enquire directly</a></div>
         </div>
       </div>
     </div>
