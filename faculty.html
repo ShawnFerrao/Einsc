@@ -69,9 +69,11 @@
       border-top:1px solid rgba(201,169,110,.18);
     }
     .hero-meta__item {
-      flex:1; min-width:140px; padding:22px 24px 22px 0;
+      flex:1; min-width:140px; padding:22px 28px;
       border-right:1px solid rgba(201,169,110,.1);
     }
+    .hero-meta__item:first-child { padding-left:0; }
+    .hero-meta__item:nth-child(2) { flex:1.5; }
     .hero-meta__item:last-child { border-right:none; }
     .hm-label { font-size:10px; font-weight:600; letter-spacing:.22em; text-transform:uppercase; color:rgba(240,236,228,.35); margin-bottom:5px; }
     .hm-value { font-size:clamp(13px,1.4vw,15px); font-weight:400; color:rgba(240,236,228,.82); }
