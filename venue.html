@@ -41,11 +41,12 @@
     }
     /* Pyramid-inspired decorative lines */
     .hero-skyline {
-      width:100%; display:block; pointer-events:none;
-      height:clamp(80px,12vw,140px);
-      object-fit:contain; object-position:center bottom;
-      filter: brightness(0) saturate(100%) invert(80%) sepia(40%) saturate(600%) hue-rotate(5deg) brightness(85%);
-      opacity:.6;
+      position:absolute; right:0; top:50%; transform:translateY(-50%);
+      width:clamp(280px,42vw,560px); height:auto;
+      display:block; pointer-events:none;
+      /* match the gold text colour #c9a96e */
+      filter: brightness(0) saturate(100%) invert(74%) sepia(28%) saturate(700%) hue-rotate(5deg) brightness(95%);
+      opacity:.55;
     }
 
     .page-hero__inner {
@@ -388,6 +389,8 @@
 <!-- -- PAGE HERO ------------------------------------------------ -->
 <section class="page-hero">
   <div class="page-hero__bg"></div>
+  <img src="https://einsc.com/wp-content/uploads/2027/01/vecteezy_dubai-skyline-silhouette_71267586-Photoroom.png"
+       alt="Dubai skyline silhouette" class="hero-skyline">
 
   <div class="page-hero__inner">
     <span class="page-hero__eyebrow">EINSC 2027 &mdash; 30 &amp; 31 January 2027, Dubai</span>
@@ -399,9 +402,6 @@
       setting; EINSC 2027 brings the substance.
     </p>
 
-
-    <img src="https://einsc.com/wp-content/uploads/2027/01/vecteezy_dubai-skyline-silhouette_71267586-Photoroom.png"
-         alt="Dubai skyline silhouette" class="hero-skyline">
 
     <div class="venue-meta">
       <div class="venue-meta__item">
